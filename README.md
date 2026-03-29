@@ -1,4 +1,4 @@
-#previsao-precos-imoveis
+Previsao preços imoveis
 
 Sobre o projeto
 Este projeto utiliza Machine Learning para prever preços de imóveis com base em características como tamanho, número de quartos e banheiros.
@@ -20,5 +20,3 @@ Interface simples e intuitiva
 # Como rodar
 pip install -r requirements.txt 
 streamlit run app.py
-
-Autor:Pedro
