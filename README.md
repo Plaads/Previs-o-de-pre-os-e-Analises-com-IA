@@ -1,6 +1,6 @@
 #previsao-precos-imoveis
 
-#Sobre o projeto
+Sobre o projeto
 Este projeto utiliza Machine Learning para prever preços de imóveis com base em características como tamanho, número de quartos e banheiros.
 
 Além disso, possui um dashboard interativo para visualização dos dados.
