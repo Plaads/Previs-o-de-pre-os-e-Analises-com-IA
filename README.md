@@ -5,18 +5,18 @@ Este projeto utiliza Machine Learning para prever preços de imóveis com base e
 
 Além disso, possui um dashboard interativo para visualização dos dados.
 
-#Tecnologias
+Tecnologias
 - Python
 - Pandas
 - Scikit-learn
 - Streamlit
 - Plotly
 
-# Funcionalidades
+Funcionalidades
 Visualização de dados em gráficos interativos
 Previsão de preços em tempo real
 Interface simples e intuitiva
 
-# Como rodar
+Como rodar
 pip install -r requirements.txt 
 streamlit run app.py
